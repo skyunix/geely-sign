@@ -1,0 +1,30 @@
+# ===== Python =====
+__pycache__/
+
+
+# 虚拟环境
+venv/
+env/
+.venv/
+.env
+
+# ===== 日志与输出 =====
+*.log
+logs/
+*.out
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ===== 操作系统 =====
+.DS_Store
+
+
+# ===== 敏感信息 =====
+config.json

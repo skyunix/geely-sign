@@ -333,9 +333,10 @@ class Galaxy:
             return True
         logger.info("🏆 %s 奖品记录（共 %s 条）", get_formatted_timestamp(), len(prizes))
         for prize in prizes:
-            name = prize.get("prizeName") or prize.get("name") or "未知奖品"
+            name = prize.get("title") or prize.get("prizeName") or prize.get("name") or "未知奖品"
+            content = prize.get("prizeContent") or ""
             got_time = prize.get("createTime") or prize.get("prizeTime") or ""
-            logger.info("  ├ %s %s", name, got_time)
+            logger.info("  ├ %s%s %s", name, f"（{content}）" if content else "", got_time)
         return True
 
     def points(self):
